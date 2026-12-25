@@ -1,0 +1,714 @@
+[
+  {
+    "signature": "f3537e1dc417cdf18ed4f94056a8ece3bb9a79a79f3813fa2800b0f4874b761e",
+    "model": "Ridge",
+    "cell": "CS2_35",
+    "id": 1,
+    "stage": "screen",
+    "seed": -1,
+    "params": {
+      "alpha": 1e-06
+    },
+    "refit_epoch": 0,
+    "score": 0.02783616107377898,
+    "epoch": 0,
+    "stop": 0,
+    "seconds": 0.04894670896464959
+  },
+  {
+    "signature": "f3537e1dc417cdf18ed4f94056a8ece3bb9a79a79f3813fa2800b0f4874b761e",
+    "model": "Ridge",
+    "cell": "CS2_36",
+    "id": 1,
+    "stage": "screen",
+    "seed": -1,
+    "params": {
+      "alpha": 1e-06
+    },
+    "refit_epoch": 0,
+    "score": 0.01901150273253915,
+    "epoch": 0,
+    "stop": 0,
+    "seconds": 0.04247631999896839
+  },
+  {
+    "signature": "f3537e1dc417cdf18ed4f94056a8ece3bb9a79a79f3813fa2800b0f4874b761e",
+    "model": "Ridge",
+    "cell": "CS2_37",
+    "id": 1,
+    "stage": "screen",
+    "seed": -1,
+    "params": {
+      "alpha": 1e-06
+    },
+    "refit_epoch": 0,
+    "score": 0.01623656121239899,
+    "epoch": 0,
+    "stop": 0,
+    "seconds": 0.04684034897945821
+  },
+  {
+    "signature": "f3537e1dc417cdf18ed4f94056a8ece3bb9a79a79f3813fa2800b0f4874b761e",
+    "model": "Ridge",
+    "cell": "CS2_38",
+    "id": 7,
+    "stage": "screen",
+    "seed": -1,
+    "params": {
+      "alpha": 1.0
+    },
+    "refit_epoch": 0,
+    "score": 0.01355446579007824,
+    "epoch": 0,
+    "stop": 0,
+    "seconds": 0.045561895007267594
+  },
+  {
+    "signature": "f3537e1dc417cdf18ed4f94056a8ece3bb9a79a79f3813fa2800b0f4874b761e",
+    "model": "GPR",
+    "cell": "CS2_35",
+    "id": 15,
+    "stage": "screen",
+    "seed": -1,
+    "params": {
+      "kernel": "matern15",
+      "length_scale_init": 10.0,
+      "noise_init": 0.001
+    },
+    "refit_epoch": 0,
+    "score": 0.012303559175605688,
+    "epoch": 0,
+    "stop": 0,
+    "seconds": 47.215430054988246
+  },
+  {
+    "signature": "f3537e1dc417cdf18ed4f94056a8ece3bb9a79a79f3813fa2800b0f4874b761e",
+    "model": "GPR",
+    "cell": "CS2_36",
+    "id": 14,
+    "stage": "screen",
+    "seed": -1,
+    "params": {
+      "kernel": "matern15",
+      "length_scale_init": 10.0,
+      "noise_init": 0.0001
+    },
+    "refit_epoch": 0,
+    "score": 0.01477268478844066,
+    "epoch": 0,
+    "stop": 0,
+    "seconds": 63.724104652996175
+  },
+  {
+    "signature": "f3537e1dc417cdf18ed4f94056a8ece3bb9a79a79f3813fa2800b0f4874b761e",
+    "model": "GPR",
+    "cell": "CS2_37",
+    "id": 9,
+    "stage": "screen",
+    "seed": -1,
+    "params": {
+      "kernel": "matern15",
+      "length_scale_init": 2.0,
+      "noise_init": 1e-06
+    },
+    "refit_epoch": 0,
+    "score": 0.012415413701159174,
+    "epoch": 0,
+    "stop": 0,
+    "seconds": 88.97198177099926
+  },
+  {
+    "signature": "f3537e1dc417cdf18ed4f94056a8ece3bb9a79a79f3813fa2800b0f4874b761e",
+    "model": "GPR",
+    "cell": "CS2_38",
+    "id": 14,
+    "stage": "screen",
+    "seed": -1,
+    "params": {
+      "kernel": "matern15",
+      "length_scale_init": 10.0,
+      "noise_init": 0.0001
+    },
+    "refit_epoch": 0,
+    "score": 0.009734026189527291,
+    "epoch": 0,
+    "stop": 0,
+    "seconds": 248.53016491699964
+  },
+  {
+    "signature": "f3537e1dc417cdf18ed4f94056a8ece3bb9a79a79f3813fa2800b0f4874b761e",
+    "model": "XGBoost",
+    "cell": "CS2_35",
+    "id": 11,
+    "stage": "review",
+    "seed": -1,
+    "params": {
+      "max_depth": 6,
+      "n_estimators": 300,
+      "learning_rate": 0.03
+    },
+    "refit_epoch": 0,
+    "score": 0.011720483632209358,
+    "epoch": 0,
+    "stop": 0,
+    "seconds": 91.56418858701363
+  },
+  {
+    "signature": "f3537e1dc417cdf18ed4f94056a8ece3bb9a79a79f3813fa2800b0f4874b761e",
+    "model": "XGBoost",
+    "cell": "CS2_36",
+    "id": 11,
+    "stage": "review",
+    "seed": -1,
+    "params": {
+      "max_depth": 6,
+      "n_estimators": 300,
+      "learning_rate": 0.03
+    },
+    "refit_epoch": 0,
+    "score": 0.014126660118283577,
+    "epoch": 0,
+    "stop": 0,
+    "seconds": 92.97400200599805
+  },
+  {
+    "signature": "f3537e1dc417cdf18ed4f94056a8ece3bb9a79a79f3813fa2800b0f4874b761e",
+    "model": "XGBoost",
+    "cell": "CS2_37",
+    "id": 7,
+    "stage": "review",
+    "seed": -1,
+    "params": {
+      "max_depth": 4,
+      "n_estimators": 300,
+      "learning_rate": 0.03
+    },
+    "refit_epoch": 0,
+    "score": 0.014415068665134013,
+    "epoch": 0,
+    "stop": 0,
+    "seconds": 18.440544622018933
+  },
+  {
+    "signature": "f3537e1dc417cdf18ed4f94056a8ece3bb9a79a79f3813fa2800b0f4874b761e",
+    "model": "XGBoost",
+    "cell": "CS2_38",
+    "id": 7,
+    "stage": "review",
+    "seed": -1,
+    "params": {
+      "max_depth": 4,
+      "n_estimators": 300,
+      "learning_rate": 0.03
+    },
+    "refit_epoch": 0,
+    "score": 0.010438938148366439,
+    "epoch": 0,
+    "stop": 0,
+    "seconds": 32.13527432101546
+  },
+  {
+    "signature": "f3537e1dc417cdf18ed4f94056a8ece3bb9a79a79f3813fa2800b0f4874b761e",
+    "model": "LSTM",
+    "cell": "CS2_35",
+    "id": 9,
+    "stage": "review",
+    "seed": -1,
+    "params": {
+      "learning_rate": 0.008,
+      "width": 32,
+      "dropout": 0.0
+    },
+    "refit_epoch": 0,
+    "score": 0.018532136080196784,
+    "epoch": 55,
+    "stop": 75,
+    "seconds": 248.85310660500545
+  },
+  {
+    "signature": "f3537e1dc417cdf18ed4f94056a8ece3bb9a79a79f3813fa2800b0f4874b761e",
+    "model": "LSTM",
+    "cell": "CS2_36",
+    "id": 11,
+    "stage": "review",
+    "seed": -1,
+    "params": {
+      "learning_rate": 0.003,
+      "width": 32,
+      "dropout": 0.1
+    },
+    "refit_epoch": 0,
+    "score": 0.013261572502550797,
+    "epoch": 81,
+    "stop": 101,
+    "seconds": 227.9912187299924
+  },
+  {
+    "signature": "f3537e1dc417cdf18ed4f94056a8ece3bb9a79a79f3813fa2800b0f4874b761e",
+    "model": "LSTM",
+    "cell": "CS2_37",
+    "id": 6,
+    "stage": "review",
+    "seed": -1,
+    "params": {
+      "learning_rate": 0.008,
+      "width": 16,
+      "dropout": 0.1
+    },
+    "refit_epoch": 0,
+    "score": 0.01784229040396751,
+    "epoch": 87,
+    "stop": 107,
+    "seconds": 186.2436201989767
+  },
+  {
+    "signature": "f3537e1dc417cdf18ed4f94056a8ece3bb9a79a79f3813fa2800b0f4874b761e",
+    "model": "LSTM",
+    "cell": "CS2_38",
+    "id": 12,
+    "stage": "review",
+    "seed": -1,
+    "params": {
+      "learning_rate": 0.008,
+      "width": 32,
+      "dropout": 0.1
+    },
+    "refit_epoch": 0,
+    "score": 0.010049580361581762,
+    "epoch": 109,
+    "stop": 129,
+    "seconds": 308.6152588069672
+  },
+  {
+    "signature": "f3537e1dc417cdf18ed4f94056a8ece3bb9a79a79f3813fa2800b0f4874b761e",
+    "model": "BiLSTM",
+    "cell": "CS2_35",
+    "id": 9,
+    "stage": "review",
+    "seed": -1,
+    "params": {
+      "learning_rate": 0.008,
+      "width": 32,
+      "dropout": 0.0
+    },
+    "refit_epoch": 0,
+    "score": 0.013881181383387906,
+    "epoch": 119,
+    "stop": 139,
+    "seconds": 391.408783906023
+  },
+  {
+    "signature": "f3537e1dc417cdf18ed4f94056a8ece3bb9a79a79f3813fa2800b0f4874b761e",
+    "model": "BiLSTM",
+    "cell": "CS2_36",
+    "id": 6,
+    "stage": "review",
+    "seed": -1,
+    "params": {
+      "learning_rate": 0.008,
+      "width": 16,
+      "dropout": 0.1
+    },
+    "refit_epoch": 0,
+    "score": 0.0132120925551779,
+    "epoch": 69,
+    "stop": 89,
+    "seconds": 252.49633825698402
+  },
+  {
+    "signature": "f3537e1dc417cdf18ed4f94056a8ece3bb9a79a79f3813fa2800b0f4874b761e",
+    "model": "BiLSTM",
+    "cell": "CS2_37",
+    "id": 9,
+    "stage": "review",
+    "seed": -1,
+    "params": {
+      "learning_rate": 0.008,
+      "width": 32,
+      "dropout": 0.0
+    },
+    "refit_epoch": 0,
+    "score": 0.01719856252564597,
+    "epoch": 50,
+    "stop": 70,
+    "seconds": 249.47400231898064
+  },
+  {
+    "signature": "f3537e1dc417cdf18ed4f94056a8ece3bb9a79a79f3813fa2800b0f4874b761e",
+    "model": "BiLSTM",
+    "cell": "CS2_38",
+    "id": 9,
+    "stage": "review",
+    "seed": -1,
+    "params": {
+      "learning_rate": 0.008,
+      "width": 32,
+      "dropout": 0.0
+    },
+    "refit_epoch": 0,
+    "score": 0.009612476697579963,
+    "epoch": 111,
+    "stop": 131,
+    "seconds": 687.2033399239881
+  },
+  {
+    "signature": "f3537e1dc417cdf18ed4f94056a8ece3bb9a79a79f3813fa2800b0f4874b761e",
+    "model": "Attention-LSTM",
+    "cell": "CS2_35",
+    "id": 9,
+    "stage": "review",
+    "seed": -1,
+    "params": {
+      "learning_rate": 0.008,
+      "width": 32,
+      "dropout": 0.0
+    },
+    "refit_epoch": 0,
+    "score": 0.013865785917860673,
+    "epoch": 119,
+    "stop": 139,
+    "seconds": 333.34684324701084
+  },
+  {
+    "signature": "f3537e1dc417cdf18ed4f94056a8ece3bb9a79a79f3813fa2800b0f4874b761e",
+    "model": "Attention-LSTM",
+    "cell": "CS2_36",
+    "id": 9,
+    "stage": "review",
+    "seed": -1,
+    "params": {
+      "learning_rate": 0.008,
+      "width": 32,
+      "dropout": 0.0
+    },
+    "refit_epoch": 0,
+    "score": 0.012338378987088103,
+    "epoch": 69,
+    "stop": 89,
+    "seconds": 446.27480949199526
+  },
+  {
+    "signature": "f3537e1dc417cdf18ed4f94056a8ece3bb9a79a79f3813fa2800b0f4874b761e",
+    "model": "Attention-LSTM",
+    "cell": "CS2_37",
+    "id": 9,
+    "stage": "review",
+    "seed": -1,
+    "params": {
+      "learning_rate": 0.008,
+      "width": 32,
+      "dropout": 0.0
+    },
+    "refit_epoch": 0,
+    "score": 0.017845080091372,
+    "epoch": 55,
+    "stop": 75,
+    "seconds": 224.58010149397887
+  },
+  {
+    "signature": "f3537e1dc417cdf18ed4f94056a8ece3bb9a79a79f3813fa2800b0f4874b761e",
+    "model": "Attention-LSTM",
+    "cell": "CS2_38",
+    "id": 9,
+    "stage": "review",
+    "seed": -1,
+    "params": {
+      "learning_rate": 0.008,
+      "width": 32,
+      "dropout": 0.0
+    },
+    "refit_epoch": 0,
+    "score": 0.009364510005472611,
+    "epoch": 68,
+    "stop": 88,
+    "seconds": 252.3230588400038
+  },
+  {
+    "signature": "f3537e1dc417cdf18ed4f94056a8ece3bb9a79a79f3813fa2800b0f4874b761e",
+    "model": "TCN",
+    "cell": "CS2_35",
+    "id": 3,
+    "stage": "review",
+    "seed": -1,
+    "params": {
+      "learning_rate": 0.008,
+      "width": 16,
+      "dropout": 0.0
+    },
+    "refit_epoch": 0,
+    "score": 0.014099421036789355,
+    "epoch": 35,
+    "stop": 55,
+    "seconds": 270.81100302399136
+  },
+  {
+    "signature": "f3537e1dc417cdf18ed4f94056a8ece3bb9a79a79f3813fa2800b0f4874b761e",
+    "model": "TCN",
+    "cell": "CS2_36",
+    "id": 1,
+    "stage": "review",
+    "seed": -1,
+    "params": {
+      "learning_rate": 0.001,
+      "width": 16,
+      "dropout": 0.0
+    },
+    "refit_epoch": 0,
+    "score": 0.010565454422871908,
+    "epoch": 58,
+    "stop": 78,
+    "seconds": 328.82243597402703
+  },
+  {
+    "signature": "f3537e1dc417cdf18ed4f94056a8ece3bb9a79a79f3813fa2800b0f4874b761e",
+    "model": "TCN",
+    "cell": "CS2_37",
+    "id": 5,
+    "stage": "review",
+    "seed": -1,
+    "params": {
+      "learning_rate": 0.003,
+      "width": 16,
+      "dropout": 0.1
+    },
+    "refit_epoch": 0,
+    "score": 0.014591191326317069,
+    "epoch": 115,
+    "stop": 135,
+    "seconds": 834.1024699670379
+  },
+  {
+    "signature": "f3537e1dc417cdf18ed4f94056a8ece3bb9a79a79f3813fa2800b0f4874b761e",
+    "model": "TCN",
+    "cell": "CS2_38",
+    "id": 9,
+    "stage": "review",
+    "seed": -1,
+    "params": {
+      "learning_rate": 0.008,
+      "width": 32,
+      "dropout": 0.0
+    },
+    "refit_epoch": 0,
+    "score": 0.009069911949025207,
+    "epoch": 64,
+    "stop": 84,
+    "seconds": 437.2173173039919
+  },
+  {
+    "signature": "f3537e1dc417cdf18ed4f94056a8ece3bb9a79a79f3813fa2800b0f4874b761e",
+    "model": "Transformer",
+    "cell": "CS2_35",
+    "id": 6,
+    "stage": "review",
+    "seed": -1,
+    "params": {
+      "learning_rate": 0.008,
+      "width": 16,
+      "dropout": 0.1
+    },
+    "refit_epoch": 0,
+    "score": 0.01457740193006713,
+    "epoch": 114,
+    "stop": 134,
+    "seconds": 581.2465531160124
+  },
+  {
+    "signature": "f3537e1dc417cdf18ed4f94056a8ece3bb9a79a79f3813fa2800b0f4874b761e",
+    "model": "Transformer",
+    "cell": "CS2_36",
+    "id": 6,
+    "stage": "review",
+    "seed": -1,
+    "params": {
+      "learning_rate": 0.008,
+      "width": 16,
+      "dropout": 0.1
+    },
+    "refit_epoch": 0,
+    "score": 0.009844859268694502,
+    "epoch": 142,
+    "stop": 150,
+    "seconds": 683.1755142890033
+  },
+  {
+    "signature": "f3537e1dc417cdf18ed4f94056a8ece3bb9a79a79f3813fa2800b0f4874b761e",
+    "model": "Transformer",
+    "cell": "CS2_37",
+    "id": 6,
+    "stage": "review",
+    "seed": -1,
+    "params": {
+      "learning_rate": 0.008,
+      "width": 16,
+      "dropout": 0.1
+    },
+    "refit_epoch": 0,
+    "score": 0.014908266886575693,
+    "epoch": 121,
+    "stop": 141,
+    "seconds": 460.1617349119624
+  },
+  {
+    "signature": "f3537e1dc417cdf18ed4f94056a8ece3bb9a79a79f3813fa2800b0f4874b761e",
+    "model": "Transformer",
+    "cell": "CS2_38",
+    "id": 7,
+    "stage": "review",
+    "seed": -1,
+    "params": {
+      "learning_rate": 0.001,
+      "width": 32,
+      "dropout": 0.0
+    },
+    "refit_epoch": 0,
+    "score": 0.00967200291787198,
+    "epoch": 47,
+    "stop": 67,
+    "seconds": 492.75161020702217
+  },
+  {
+    "signature": "f3537e1dc417cdf18ed4f94056a8ece3bb9a79a79f3813fa2800b0f4874b761e",
+    "model": "TCN-Transformer",
+    "cell": "CS2_35",
+    "id": 5,
+    "stage": "review",
+    "seed": -1,
+    "params": {
+      "learning_rate": 0.003,
+      "width": 16,
+      "dropout": 0.1
+    },
+    "refit_epoch": 0,
+    "score": 0.01501358051427095,
+    "epoch": 99,
+    "stop": 119,
+    "seconds": 1005.1523940800107
+  },
+  {
+    "signature": "f3537e1dc417cdf18ed4f94056a8ece3bb9a79a79f3813fa2800b0f4874b761e",
+    "model": "TCN-Transformer",
+    "cell": "CS2_36",
+    "id": 6,
+    "stage": "review",
+    "seed": -1,
+    "params": {
+      "learning_rate": 0.008,
+      "width": 16,
+      "dropout": 0.1
+    },
+    "refit_epoch": 0,
+    "score": 0.010947480306041096,
+    "epoch": 129,
+    "stop": 149,
+    "seconds": 985.202089578961
+  },
+  {
+    "signature": "f3537e1dc417cdf18ed4f94056a8ece3bb9a79a79f3813fa2800b0f4874b761e",
+    "model": "TCN-Transformer",
+    "cell": "CS2_37",
+    "id": 6,
+    "stage": "review",
+    "seed": -1,
+    "params": {
+      "learning_rate": 0.008,
+      "width": 16,
+      "dropout": 0.1
+    },
+    "refit_epoch": 0,
+    "score": 0.015259931858880221,
+    "epoch": 146,
+    "stop": 150,
+    "seconds": 879.7527078940184
+  },
+  {
+    "signature": "f3537e1dc417cdf18ed4f94056a8ece3bb9a79a79f3813fa2800b0f4874b761e",
+    "model": "TCN-Transformer",
+    "cell": "CS2_38",
+    "id": 7,
+    "stage": "review",
+    "seed": -1,
+    "params": {
+      "learning_rate": 0.001,
+      "width": 32,
+      "dropout": 0.0
+    },
+    "refit_epoch": 0,
+    "score": 0.010841984586626427,
+    "epoch": 16,
+    "stop": 36,
+    "seconds": 535.176108427986
+  },
+  {
+    "signature": "f3537e1dc417cdf18ed4f94056a8ece3bb9a79a79f3813fa2800b0f4874b761e",
+    "model": "DLinear (adapted)",
+    "cell": "CS2_35",
+    "id": 8,
+    "stage": "review",
+    "seed": -1,
+    "params": {
+      "learning_rate": 0.005,
+      "kernel_size": 5,
+      "sharing": "individual"
+    },
+    "refit_epoch": 0,
+    "score": 0.027513392941956077,
+    "epoch": 81,
+    "stop": 101,
+    "seconds": 214.3756979109603
+  },
+  {
+    "signature": "f3537e1dc417cdf18ed4f94056a8ece3bb9a79a79f3813fa2800b0f4874b761e",
+    "model": "DLinear (adapted)",
+    "cell": "CS2_36",
+    "id": 12,
+    "stage": "review",
+    "seed": -1,
+    "params": {
+      "learning_rate": 0.005,
+      "kernel_size": 7,
+      "sharing": "individual"
+    },
+    "refit_epoch": 0,
+    "score": 0.01951953881908398,
+    "epoch": 51,
+    "stop": 71,
+    "seconds": 54.759671925974544
+  },
+  {
+    "signature": "f3537e1dc417cdf18ed4f94056a8ece3bb9a79a79f3813fa2800b0f4874b761e",
+    "model": "DLinear (adapted)",
+    "cell": "CS2_37",
+    "id": 8,
+    "stage": "review",
+    "seed": -1,
+    "params": {
+      "learning_rate": 0.005,
+      "kernel_size": 5,
+      "sharing": "individual"
+    },
+    "refit_epoch": 0,
+    "score": 0.015207366228997573,
+    "epoch": 55,
+    "stop": 75,
+    "seconds": 235.5786099290126
+  },
+  {
+    "signature": "f3537e1dc417cdf18ed4f94056a8ece3bb9a79a79f3813fa2800b0f4874b761e",
+    "model": "DLinear (adapted)",
+    "cell": "CS2_38",
+    "id": 4,
+    "stage": "review",
+    "seed": -1,
+    "params": {
+      "learning_rate": 0.005,
+      "kernel_size": 3,
+      "sharing": "individual"
+    },
+    "refit_epoch": 0,
+    "score": 0.013615803491578163,
+    "epoch": 127,
+    "stop": 147,
+    "seconds": 141.49786453100387
+  }
+]

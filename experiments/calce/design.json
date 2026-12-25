@@ -1,0 +1,149 @@
+{
+  "features": [
+    "HI1",
+    "HI2",
+    "HI3",
+    "HI4",
+    "HI5",
+    "HI6",
+    "HI7",
+    "position_mask"
+  ],
+  "groups": {
+    "A": {
+      "target": "capacity",
+      "base_mode": "none",
+      "parameter_origin": "toa",
+      "action": "fit",
+      "loss": "MSE_standardized_capacity"
+    },
+    "B": {
+      "target": "capacity",
+      "base_mode": "standardized_input_at_head",
+      "parameter_origin": "toa",
+      "action": "fit",
+      "loss": "MSE_standardized_capacity"
+    },
+    "C": {
+      "target": "delta",
+      "base_mode": "add_measured_base",
+      "parameter_origin": "toa",
+      "action": "fit",
+      "loss": "MSE_standardized_delta"
+    },
+    "D": {
+      "target": "delta",
+      "base_mode": "add_measured_base",
+      "parameter_origin": "random",
+      "action": "fit",
+      "loss": "MSE_standardized_delta"
+    }
+  },
+  "files": {
+    "targets.csv": "c855c8238820ad04e3c907870d30f406798f1c7a540a6864ca9d52ae7d3fbf62",
+    "windows.csv": "906b97cbfb847a000cfb9b540c059bbc179acb754a242f2bc9c5f45645d9de20",
+    "CS2_35_refit.npz": "23a35d40686e9e8c28b90e498bb6437151ada7a9e09223e4e9ef2197a35c7d34",
+    "CS2_35_scaler.csv": "9fc56fc5087a736de38aa76f438f849b0dbd9ca6f27eb5eefd95f69d4f1185ca",
+    "CS2_35_test.npz": "e98c73b1c70b57db217f7d015c2899e330c01b6a5887e224ffff68d16b96fe76",
+    "CS2_36_refit.npz": "a7d5fc64a1283f031873904a55aa284656fa4259feb34540594d95a40e96b5f5",
+    "CS2_36_scaler.csv": "cc172513bd9850108d87c995d0e65c90c0f21406e304a57fce90c922f626205c",
+    "CS2_36_test.npz": "040288f98b289a937e772a505169af3b771f402b73eee1ad5de350f1281d1196",
+    "CS2_37_refit.npz": "b513b7e84bef577cd8373c202a53a27024ac42c0b359e9272241494149052a28",
+    "CS2_37_scaler.csv": "e89193fe3785682cdf6c941d89fb998b123dea1d2100fdf7f5f894a80f531efe",
+    "CS2_37_test.npz": "2f0d14b3ac5ea46248341c2b4bd60d9b14b8cbd688a5661cecdef442f67c368b",
+    "CS2_38_refit.npz": "d1ad79f089e981e320ba956d4e6085da86cdc8aae05ebe1c702a5a6c1bbeca5e",
+    "CS2_38_scaler.csv": "0712f4c065c3b2ed0e0b7563069bb5a0aa87d9884852eeaa3de16e0cf3ab638b",
+    "CS2_38_test.npz": "55d39fe9351501d57ef9b48169a944f379e557ee154347a96e30b7290669e9ac"
+  },
+  "folds": [
+    {
+      "test_cell": "CS2_35",
+      "refit_cells": [
+        "CS2_36",
+        "CS2_37",
+        "CS2_38"
+      ],
+      "refit_n": 2819,
+      "counts": {
+        "registered": 886,
+        "N": 885,
+        "P": 879,
+        "V": 820,
+        "S": 820,
+        "S_trailing": 0,
+        "base_outside_S": 32,
+        "post_gap": 31,
+        "P_not_S": 59,
+        "V_not_S": 0,
+        "last_scored_registration": 886
+      }
+    },
+    {
+      "test_cell": "CS2_36",
+      "refit_cells": [
+        "CS2_35",
+        "CS2_37",
+        "CS2_38"
+      ],
+      "refit_n": 2742,
+      "counts": {
+        "registered": 976,
+        "N": 975,
+        "P": 949,
+        "V": 913,
+        "S": 897,
+        "S_trailing": 11,
+        "base_outside_S": 32,
+        "post_gap": 31,
+        "P_not_S": 52,
+        "V_not_S": 16,
+        "last_scored_registration": 965
+      }
+    },
+    {
+      "test_cell": "CS2_37",
+      "refit_cells": [
+        "CS2_35",
+        "CS2_36",
+        "CS2_38"
+      ],
+      "refit_n": 2669,
+      "counts": {
+        "registered": 1043,
+        "N": 1042,
+        "P": 1035,
+        "V": 970,
+        "S": 970,
+        "S_trailing": 0,
+        "base_outside_S": 35,
+        "post_gap": 34,
+        "P_not_S": 65,
+        "V_not_S": 0,
+        "last_scored_registration": 1043
+      }
+    },
+    {
+      "test_cell": "CS2_38",
+      "refit_cells": [
+        "CS2_35",
+        "CS2_36",
+        "CS2_37"
+      ],
+      "refit_n": 2687,
+      "counts": {
+        "registered": 1032,
+        "N": 1031,
+        "P": 1024,
+        "V": 952,
+        "S": 952,
+        "S_trailing": 0,
+        "base_outside_S": 36,
+        "post_gap": 35,
+        "P_not_S": 72,
+        "V_not_S": 0,
+        "last_scored_registration": 1032
+      }
+    }
+  ],
+  "registered": 3937
+}

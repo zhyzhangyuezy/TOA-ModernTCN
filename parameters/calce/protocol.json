@@ -1,0 +1,58 @@
+{
+  "version": "Window-R2 1.1",
+  "data": "27eaba6c6281720e1b0b7ae3b0779a34e1f674fd313b0c803be7ea4ca867944b",
+  "smoke": false,
+  "training": {
+    "epochs": 32,
+    "batch": 256,
+    "weight_decay": 0.01,
+    "clip": 1.0,
+    "T_max": 32,
+    "eta_min": 0.0,
+    "inference_batch": 128,
+    "checkpoint": "last",
+    "drop_last": false,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "epochs": 32,
+  "population": 12,
+  "updates": 8,
+  "repetitions": 12,
+  "train_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "screen": [
+    0,
+    1
+  ],
+  "extra": [
+    2,
+    3,
+    4
+  ],
+  "code": {
+    "settings.py": "183d13014d3178d9c8cbeaf5620a40ccafe6678d719891b9c0c3c62c12b6b581",
+    "inputs.py": "dada038736b54e263232a1fa28408b4272d12e590a34235ec1820972a620dc2b",
+    "space.json": "d749e9d2ad4c020036acdee2cc52da3fe0064250352b1b83e401c837f2fb71df",
+    "search.py": "ceaf8536c9ea9f1b7d45dcaf040621ddfb0357ef6824e56a245511b5b6fdcfce",
+    "model.py": "4af18c54ed495054b457cc7983a37aca84e16c3da5a7c826f8a5b58dc896d670",
+    "trainer.py": "74e249b0a769a0de4a54e8dda2727446cf3c35bfc124acb937625cca80bbe2dc",
+    "experiment.py": "8492ad12c4f89196023fa6405f586ad6e8e4dce4dd2ddbeb05c41978a0218fbb",
+    "locking.py": "793cc89c0834f3775b16c5fe9eccda540223e43483eab3727c97cce7d06cc091"
+  },
+  "torch": "2.6.0+cu118",
+  "numpy": "2.2.3",
+  "python": "3.12.16",
+  "platform": "Linux",
+  "cpu": "x86_64"
+}

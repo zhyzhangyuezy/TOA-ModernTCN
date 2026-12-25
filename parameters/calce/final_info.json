@@ -1,0 +1,36 @@
+{
+  "signature": "e4c954693c44e3c18071cba7fabd370b09208dccd894491fe4eacbf443dbaabd",
+  "smoke": false,
+  "outputs": {
+    "candidates.csv": "9c7fe914076172ae9d0091116d24ff958724cb45c52bda3af4c97210411c1be3",
+    "convergence.csv": "35ef708981058865823c48f77bb4ab5b84251539602ade1ca6c9fe6271eecaad",
+    "diversity.csv": "a517cd6def0b43f8da8e60d3fff28934631c1c5302c0f62bd9181c0efb1d761f",
+    "fit_metrics.csv": "a3adfbf6f74b077eb64b96b1f7656566b9401560d493ff38b38a66d99ede097a",
+    "fold_parameters.csv": "cede962fbec46d5b31d20c40e227fa9e32d11007a25d1cc272e9504cc982d974",
+    "folds.csv": "0e9053f042d96b693807cbbbc2025f060a75f7f30202c97a919a5d55b6b79439",
+    "handoff.json": "95c18608ddcc1fc019f39ff9ceefc04f5aebc87044a7d55838613919846ac3fe",
+    "mechanisms.csv": "d0b098dc55f3069c9b0e45fb357a4eb83274cadfe418b94526482a53ad32f291",
+    "paired.csv": "5c323b2f9c279cc5bbbf1998e05e37517cd9c4bb8c285811319c3f6b48d916af",
+    "review.csv": "dc54b6a1fd7deef5f8b1a54ab77bd1d8f8215b3908ddf6c692eb2d63997e1fd2",
+    "selected.csv": "4f00a76e38cb1cd01b94cfc0cec0c0463b2ba2a27ca58dcde9fd0da14b4ce01f",
+    "shortlist.csv": "5fe30f1b4629d63e6289d712046921e1d590fba88428774bbe4d1bcb85b81926",
+    "winner_lr.csv": "b5f46800751ca42cb6345973f4576f1e3c908829a425576a3b688617867e99c6",
+    "winners.csv": "90ab08f3cad18b8c1ce1d48601c8dd7c3291cda43241c977209587551bbda0ae"
+  },
+  "pairs": 48,
+  "budget": 108,
+  "logical_scores": 10368,
+  "reviewed": 288,
+  "unique_fits": 61344,
+  "screen_seeds": [
+    0,
+    1
+  ],
+  "extra_seeds": [
+    2,
+    3,
+    4
+  ],
+  "toa": 0.0051459489177364485,
+  "random": 0.00518419654131141
+}

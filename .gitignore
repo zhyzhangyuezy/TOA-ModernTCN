@@ -1,0 +1,38 @@
+# Python and local workspaces
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Source data, reconstructed inputs and analyses
+/data/raw/
+/data/processed/
+/experiments/inputs/splits/
+/experiments/calce/*.csv
+/experiments/nasa/*.csv
+/baselines/data/
+/preprocessing/*.csv
+!/preprocessing/raw_A1.csv
+*.xlsx
+*.mat
+*.npz
+*.npy
+
+# Training artifacts
+runs/
+sensitivity_runs/
+*.pt
+*.pth
+*.pkl
+*.sqlite3*
+*.log
+*.tar.gz
+*.zip
+.active

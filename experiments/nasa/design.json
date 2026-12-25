@@ -1,0 +1,90 @@
+{
+  "features": [
+    "HI1",
+    "HI2",
+    "HI3",
+    "HI4",
+    "HI5",
+    "HI6",
+    "HI7",
+    "position_mask"
+  ],
+  "groups": {
+    "A": {
+      "target": "capacity",
+      "base_mode": "none",
+      "parameter_origin": "toa",
+      "loss": "MSE_standardized_capacity",
+      "action": "fit",
+      "model": "ModernTCN"
+    },
+    "B": {
+      "target": "capacity",
+      "base_mode": "standardized_input_at_head",
+      "parameter_origin": "toa",
+      "loss": "MSE_standardized_capacity",
+      "action": "fit",
+      "model": "ModernTCN_capacity_input"
+    },
+    "C": {
+      "target": "delta",
+      "base_mode": "add_measured_base",
+      "parameter_origin": "toa",
+      "loss": "MSE_standardized_delta",
+      "action": "fit",
+      "model": "TOA_ModernTCN_residual"
+    },
+    "R": {
+      "action": "fit",
+      "target": "capacity",
+      "base_mode": "none",
+      "parameter_origin": "CALCE_final_per_source_fold",
+      "status": "verified_config",
+      "seeds": null,
+      "model": "Ridge",
+      "solver": "svd",
+      "fit_intercept": true
+    },
+    "G": {
+      "action": "fit",
+      "target": "capacity",
+      "base_mode": "none",
+      "parameter_origin": "CALCE_final_per_source_fold",
+      "status": "verified_config",
+      "seeds": null,
+      "model": "GPR",
+      "optimizer": null,
+      "alpha": 1e-08,
+      "normalize_y": false,
+      "kernel_source": "final detail.params"
+    },
+    "L": {
+      "action": "fit",
+      "target": "capacity",
+      "base_mode": "none",
+      "parameter_origin": "CALCE_final_per_source_fold",
+      "status": "verified_config",
+      "model": "Attention-LSTM",
+      "epochs": "per source_config in baseline_configs.json",
+      "early_stopping": false
+    }
+  },
+  "files": {
+    "targets.csv": "c855c8238820ad04e3c907870d30f406798f1c7a540a6864ca9d52ae7d3fbf62",
+    "windows.csv": "906b97cbfb847a000cfb9b540c059bbc179acb754a242f2bc9c5f45645d9de20",
+    "B0005_refit.npz": "962de9e31832c0be08e1066d25cd7e4e7c1be7b8e409f1bcbf06c37e88c21514",
+    "B0005_scaler.csv": "2d3c3ec4b31d9c4c5692bb97c11848d05ef67522a52771da309a90a0f1c1dce6",
+    "B0005_test.npz": "4202cedbb7e06aa68feec5b8fe91cddf495939eed31041839d5b4b58e9ef59bd",
+    "B0006_refit.npz": "987dfa522f83a5df6127aeacb69e322260bcf32e8f4a60f80ecfa8ed24af3975",
+    "B0006_scaler.csv": "c5a84d32a73956defd952d76ef7ddb4fc37ce372ac46d03b4a373fb3917e05aa",
+    "B0006_test.npz": "dd390087c1f6c77a6ad545c230206dfe0f32661721b881b667b9dc5fe7318c4b",
+    "B0007_refit.npz": "9c771b7d27cd6f3090be2386537275b40461fe459e9b247c8723d424260b6af5",
+    "B0007_scaler.csv": "82053c7ea87b7afb90dfb266e3dbd3d9d1f4ed264fc1c59e4acf1e1fd9576989",
+    "B0007_test.npz": "d7c8adb5740765f009da5044746a9bea9d93bf4155a078367c1e110170590c9e",
+    "B0018_refit.npz": "627e59e0a1524a3734f662d02889ccef2a9d7c6836d7fb163ca0166a911a574f",
+    "B0018_scaler.csv": "ce4ee233173e08e151a86455a02010b2fae8f6a64720f48de0405a4a0d41ba73",
+    "B0018_test.npz": "3a2321a64caa2360fe247e36c1b284fe4256b125f873c9b67a39eb1b86829128",
+    "baseline_configs.json": "906bd592395c3f51d747ee49229b9a547f661fa6d1a5629ce4f5b9d417f2bf28",
+    "nasa_events.csv": "64ae4743c2b7dd4d224eb93a7e8995fd95bf50ae0b2eb4bebb99f79d267a0fdc"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "version": "Window-R2 1.1",
+  "signature": "e4c954693c44e3c18071cba7fabd370b09208dccd894491fe4eacbf443dbaabd",
+  "manifest": "27eaba6c6281720e1b0b7ae3b0779a34e1f674fd313b0c803be7ea4ca867944b",
+  "training": {
+    "epochs": 32,
+    "batch": 256,
+    "weight_decay": 0.01,
+    "clip": 1.0,
+    "T_max": 32,
+    "eta_min": 0.0,
+    "inference_batch": 128,
+    "checkpoint": "last",
+    "drop_last": false,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "selection": "Minimum 5-seed review mean per fold, tie: smaller search seed",
+  "files": {
+    "selected.csv": "4f00a76e38cb1cd01b94cfc0cec0c0463b2ba2a27ca58dcde9fd0da14b4ce01f",
+    "fold_parameters.csv": "cede962fbec46d5b31d20c40e227fa9e32d11007a25d1cc272e9504cc982d974",
+    "winners.csv": "90ab08f3cad18b8c1ce1d48601c8dd7c3291cda43241c977209587551bbda0ae",
+    "paired.csv": "5c323b2f9c279cc5bbbf1998e05e37517cd9c4bb8c285811319c3f6b48d916af"
+  }
+}

@@ -1,0 +1,198 @@
+[
+  {
+    "group": "R",
+    "model": "Ridge",
+    "source_config": "CS2_35",
+    "config_id": "6b33d83f8b6fbc37b5843b9bc59ef6bf1da9ea4d615694b929f7fa57484c6547",
+    "candidate": 1,
+    "params": {
+      "alpha": 1e-06,
+      "solver": "svd",
+      "fit_intercept": true
+    },
+    "source": "baseline_compare_11/formal/jobs/final_00_CS2_35_01_-1.json",
+    "source_sha256": "b025d930ea435418d092b1c587abcb44c904542364d7b392cf53b5f09dbd1447"
+  },
+  {
+    "group": "R",
+    "model": "Ridge",
+    "source_config": "CS2_36",
+    "config_id": "6b33d83f8b6fbc37b5843b9bc59ef6bf1da9ea4d615694b929f7fa57484c6547",
+    "candidate": 1,
+    "params": {
+      "alpha": 1e-06,
+      "solver": "svd",
+      "fit_intercept": true
+    },
+    "source": "baseline_compare_11/formal/jobs/final_00_CS2_36_01_-1.json",
+    "source_sha256": "39895cd4fefe858b629b4d9895ce976a3c2a17a099424f34265e596d14e86fe9"
+  },
+  {
+    "group": "R",
+    "model": "Ridge",
+    "source_config": "CS2_37",
+    "config_id": "6b33d83f8b6fbc37b5843b9bc59ef6bf1da9ea4d615694b929f7fa57484c6547",
+    "candidate": 1,
+    "params": {
+      "alpha": 1e-06,
+      "solver": "svd",
+      "fit_intercept": true
+    },
+    "source": "baseline_compare_11/formal/jobs/final_00_CS2_37_01_-1.json",
+    "source_sha256": "72df1ad5d9c7059c68281e91627dd42b452043dbc8505048ab43f020bc631e4f"
+  },
+  {
+    "group": "R",
+    "model": "Ridge",
+    "source_config": "CS2_38",
+    "config_id": "e68aad5c1088ee8c1eff8e7c94445e98c6444f8acd0fec1f5e7310e68d8640f3",
+    "candidate": 7,
+    "params": {
+      "alpha": 1.0,
+      "solver": "svd",
+      "fit_intercept": true
+    },
+    "source": "baseline_compare_11/formal/jobs/final_00_CS2_38_07_-1.json",
+    "source_sha256": "6ae85729460994331858a54604460315d80957b9dea7e32778857d31024b72c9"
+  },
+  {
+    "group": "G",
+    "model": "GPR",
+    "source_config": "CS2_35",
+    "config_id": "6e355121076f97a41bcf273187dce800924dfe6697c997c0de231091d24fba72",
+    "candidate": 15,
+    "params": {
+      "kernel": "matern15",
+      "constant_value": 16.862924783944425,
+      "length_scale": 81.28246556271226,
+      "noise_level": 0.00044241803510066324,
+      "alpha": 1e-08,
+      "optimizer": null,
+      "normalize_y": false
+    },
+    "source": "baseline_compare_11/formal/jobs/final_01_CS2_35_15_-1.json",
+    "source_sha256": "a0db95369f50618efd3f024f31ff9288b877279b7d637e7d1764951779f30eb8"
+  },
+  {
+    "group": "G",
+    "model": "GPR",
+    "source_config": "CS2_36",
+    "config_id": "765730a2277ea7d882f4a3bcee07ef335d3cebd869625893696743fa4588d857",
+    "candidate": 14,
+    "params": {
+      "kernel": "matern15",
+      "constant_value": 30.153298941181326,
+      "length_scale": 110.60611171415844,
+      "noise_level": 0.00045419245596071175,
+      "alpha": 1e-08,
+      "optimizer": null,
+      "normalize_y": false
+    },
+    "source": "baseline_compare_11/formal/jobs/final_01_CS2_36_14_-1.json",
+    "source_sha256": "21296b72486dba8702375b7b1a38c901c384c6f84ac68fa418268f27b6279bb6"
+  },
+  {
+    "group": "G",
+    "model": "GPR",
+    "source_config": "CS2_37",
+    "config_id": "ce90608c1450a39547d3a9b9c893659956caf2937eb0e7442171474968bfce7b",
+    "candidate": 9,
+    "params": {
+      "kernel": "matern15",
+      "constant_value": 32.9318099265033,
+      "length_scale": 114.69068851580977,
+      "noise_level": 0.0005627858486610726,
+      "alpha": 1e-08,
+      "optimizer": null,
+      "normalize_y": false
+    },
+    "source": "baseline_compare_11/formal/jobs/final_01_CS2_37_09_-1.json",
+    "source_sha256": "d3cab559a925ed251345fdde767d98c6b7ffad03e7271e8f19d3fae70d66c4c8"
+  },
+  {
+    "group": "G",
+    "model": "GPR",
+    "source_config": "CS2_38",
+    "config_id": "7cac80277160467e81a474de905c874b651f1fc18e7a3a322a9011ff10ada905",
+    "candidate": 14,
+    "params": {
+      "kernel": "matern15",
+      "constant_value": 13.586188138206355,
+      "length_scale": 71.55209512675893,
+      "noise_level": 0.0004529476582192677,
+      "alpha": 1e-08,
+      "optimizer": null,
+      "normalize_y": false
+    },
+    "source": "baseline_compare_11/formal/jobs/final_01_CS2_38_14_-1.json",
+    "source_sha256": "9b82317adfc8b2aae12789b51ba9dde75c45aa860de0390db820d44762d557c2"
+  },
+  {
+    "group": "L",
+    "model": "Attention-LSTM",
+    "source_config": "CS2_35",
+    "config_id": "6a0707eedb6787d6b071d89a216ecc9de084cc0e3936b37a117f1876abf8a0a9",
+    "candidate": 9,
+    "params": {
+      "learning_rate": 0.008,
+      "width": 32,
+      "dropout": 0.0,
+      "epochs": 119,
+      "batch": 32,
+      "T_max": 150
+    },
+    "source": "baseline_compare_11/formal/jobs/final_05_CS2_35_09_0.json",
+    "source_sha256": "d151abe9a8fb632c6bd21b0ae9b48bd3f7157e27f78505ef3b235673c540203a"
+  },
+  {
+    "group": "L",
+    "model": "Attention-LSTM",
+    "source_config": "CS2_36",
+    "config_id": "d14a64c9ce67d90f226924def6a689ff38a1a527f2fd6c60c58a2a91b06c48b9",
+    "candidate": 9,
+    "params": {
+      "learning_rate": 0.008,
+      "width": 32,
+      "dropout": 0.0,
+      "epochs": 69,
+      "batch": 32,
+      "T_max": 150
+    },
+    "source": "baseline_compare_11/formal/jobs/final_05_CS2_36_09_0.json",
+    "source_sha256": "5683e1d2b0cd96eca84edce7829b01f853a2b9778d8d747a3e8ed991fc69a02c"
+  },
+  {
+    "group": "L",
+    "model": "Attention-LSTM",
+    "source_config": "CS2_37",
+    "config_id": "d657e9830089ca54c4ab30895e19f1d1930bacf9f9eb25f1a35fcbf45f37608b",
+    "candidate": 9,
+    "params": {
+      "learning_rate": 0.008,
+      "width": 32,
+      "dropout": 0.0,
+      "epochs": 55,
+      "batch": 32,
+      "T_max": 150
+    },
+    "source": "baseline_compare_11/formal/jobs/final_05_CS2_37_09_0.json",
+    "source_sha256": "4a1756acc2372eba9ff90db4b1a6dedd7b0ca614242c6ba84e797eee9920d056"
+  },
+  {
+    "group": "L",
+    "model": "Attention-LSTM",
+    "source_config": "CS2_38",
+    "config_id": "ea54231a2959f653e0c93b56e55899de33c96b472865ac5c02008143c8e93000",
+    "candidate": 9,
+    "params": {
+      "learning_rate": 0.008,
+      "width": 32,
+      "dropout": 0.0,
+      "epochs": 68,
+      "batch": 32,
+      "T_max": 150
+    },
+    "source": "baseline_compare_11/formal/jobs/final_05_CS2_38_09_0.json",
+    "source_sha256": "c2a8de13a9c29aa0feefcdfd4212a8bf6bf9904b636abfb9071a676683871e87"
+  }
+]

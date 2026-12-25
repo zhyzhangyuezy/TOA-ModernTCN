@@ -1,0 +1,7 @@
+# CPython 3.12. Training runs on CPU. See README for the PyTorch build.
+numpy==2.2.3
+pandas==2.2.3
+scipy==1.15.2
+scikit-learn==1.6.1
+torch>=2.6,<3
+xgboost>=2.1.4,<4

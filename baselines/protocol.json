@@ -1,0 +1,275 @@
+{
+  "version": "1.2",
+  "primary_comparison": "CALCE S, full-system comparison with different capacity information",
+  "features": [
+    "HI1",
+    "HI2",
+    "HI3",
+    "HI4",
+    "HI5",
+    "HI6",
+    "HI7",
+    "position_mask"
+  ],
+  "window": 8,
+  "folds": [
+    {
+      "test": "CS2_35",
+      "dev": [
+        "CS2_36",
+        "CS2_37",
+        "CS2_38"
+      ],
+      "test_n": 820,
+      "refit_n": 2819
+    },
+    {
+      "test": "CS2_36",
+      "dev": [
+        "CS2_35",
+        "CS2_37",
+        "CS2_38"
+      ],
+      "test_n": 897,
+      "refit_n": 2742
+    },
+    {
+      "test": "CS2_37",
+      "dev": [
+        "CS2_35",
+        "CS2_36",
+        "CS2_38"
+      ],
+      "test_n": 970,
+      "refit_n": 2669
+    },
+    {
+      "test": "CS2_38",
+      "dev": [
+        "CS2_35",
+        "CS2_36",
+        "CS2_37"
+      ],
+      "test_n": 952,
+      "refit_n": 2687
+    }
+  ],
+  "main_reuse_only": "16c861cd6b9e4afcc2826179dc7b62c6ff9fdeef30131765f969616bee6ab7ec",
+  "deterministic": [
+    "Ridge",
+    "GPR"
+  ],
+  "models": [
+    "Ridge",
+    "GPR",
+    "XGBoost",
+    "LSTM",
+    "BiLSTM",
+    "Attention-LSTM",
+    "TCN",
+    "Transformer",
+    "TCN-Transformer",
+    "DLinear (adapted)"
+  ],
+  "inner": {
+    "validation": "leave-one-development-cell-out",
+    "screen_seeds": [
+      0,
+      1
+    ],
+    "extra_seeds": [
+      2,
+      3,
+      4
+    ],
+    "shortlist": 3,
+    "deterministic_fits_per_candidate_per_split": 1,
+    "criterion": "equal mean over three validation cells and seeds at common epoch; RMSE_Ah",
+    "rank_neural": [
+      "unrounded_best_score",
+      "earliest_best_epoch",
+      "candidate_id"
+    ],
+    "rank_other": [
+      "unrounded_score",
+      "candidate_id"
+    ],
+    "shortlist_unit": "distinct configurations per outer fold and model",
+    "validation_complete": true
+  },
+  "neural": {
+    "batch": 32,
+    "drop_last": false,
+    "clip": 1,
+    "weight_decay": 0.01,
+    "optimizer": "AdamW",
+    "scheduler": "CosineAnnealingLR",
+    "T_max": 150,
+    "eta_min": 0,
+    "early_stopping": true,
+    "loss": "MSE_standardized_capacity",
+    "applies_to": [
+      "LSTM",
+      "BiLSTM",
+      "Attention-LSTM",
+      "TCN",
+      "Transformer",
+      "TCN-Transformer",
+      "DLinear (adapted)"
+    ],
+    "max_epochs": 150,
+    "early_stopping_scope": "inner only, candidate-level synchronized at each epoch across all validation cells and seeds",
+    "validation_every_epochs": 1,
+    "patience": 20,
+    "min_delta_Ah": 1e-12,
+    "improvement": "current < best - min_delta_Ah",
+    "selection": "best epoch before stop; preserve earlier on tie",
+    "review": "replay from epoch one using 5 seeds; extend 2 seed trajectories from saved stop states if needed",
+    "resume_state": [
+      "weights",
+      "optimizer",
+      "scheduler",
+      "rng",
+      "shuffle_generator",
+      "epoch",
+      "validation_history"
+    ],
+    "outer_early_stopping": false,
+    "outer_refit": "same selected epoch across all five fresh fits, T_max stays 150",
+    "scheduler_step": "after each epoch"
+  },
+  "xgboost": {
+    "tree_method": "hist",
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "reg_lambda": 1,
+    "objective": "reg:squarederror"
+  },
+  "gpr": {
+    "amplitude_init": 1.0,
+    "amplitude_bounds": [
+      0.001,
+      1000.0
+    ],
+    "length_scale_bounds": [
+      0.01,
+      1000.0
+    ],
+    "noise_bounds": [
+      1e-08,
+      0.1
+    ],
+    "alpha": 1e-08,
+    "normalize_y": false,
+    "optimizer_maxiter": 50,
+    "optimizer_maxfun": 100,
+    "optimizer_ftol": 1e-09,
+    "n_restarts_optimizer": 0,
+    "training_subsample": null,
+    "optimizer": "L-BFGS-B",
+    "objective": "negative log marginal likelihood on fit rows only",
+    "kernel": [
+      "rbf",
+      "matern15",
+      "matern25"
+    ],
+    "length_scale_init": [
+      2,
+      10
+    ],
+    "noise_init": [
+      1e-06,
+      0.0001,
+      0.001,
+      0.01
+    ],
+    "candidate_count": 24,
+    "noise_parameter": "variance, standardized capacity scale",
+    "outer_refit": "restart optimization on three dev cells from selected initialization",
+    "output": "posterior mean",
+    "log": [
+      "theta",
+      "boundary_hits",
+      "iterations",
+      "optimizer_status",
+      "warnings"
+    ]
+  },
+  "outer_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "metrics": [
+    "RMSE_Ah",
+    "MAE_Ah",
+    "MAPE_percent",
+    "R2"
+  ],
+  "expected": {
+    "targets": 3639,
+    "candidates": 132,
+    "selected_configs": 40,
+    "inner_fits": 3600,
+    "refits": 168,
+    "total_new_fits": 3768,
+    "baseline_prediction_rows": 152838,
+    "all_prediction_rows": 171033,
+    "selected_epochs": 28,
+    "neural_inner_fits": 2772,
+    "neural_inner_epochs_max": 415800
+  },
+  "baseline_task": {
+    "applies_to": [
+      "Ridge",
+      "GPR",
+      "XGBoost",
+      "LSTM",
+      "BiLSTM",
+      "Attention-LSTM",
+      "TCN",
+      "Transformer",
+      "TCN-Transformer",
+      "DLinear (adapted)"
+    ],
+    "capacity_residual_path": false,
+    "previous_capacity_as_feature": false,
+    "learn_delta": false,
+    "external_addition": false,
+    "feature_skip_connections_allowed": true,
+    "feature_array": "X",
+    "fit_label": "capacity",
+    "target_scaler": {
+      "source": "capacity",
+      "scope": "current fit or refit only",
+      "ddof": 0,
+      "require_positive_sd": true
+    },
+    "prediction_Ah": "mu_capacity + sd_capacity * model(X)",
+    "excluded_predictor_fields": [
+      "base",
+      "base_id",
+      "delta",
+      "capacity",
+      "target_id",
+      "cell",
+      "valid_cycle_index",
+      "tail"
+    ],
+    "inference_inputs": [
+      "X"
+    ],
+    "test_invariance": [
+      "remove or shuffle base and delta",
+      "perturb scoring labels only"
+    ]
+  },
+  "main_model": {
+    "retrain": false,
+    "capacity_residual_path": true,
+    "uses_previous_measured_capacity": true,
+    "usage": "only after baseline predictions are locked"
+  }
+}
